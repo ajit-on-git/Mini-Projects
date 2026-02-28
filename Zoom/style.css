@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eef2f7, #dbeafe);
+  font-family: Arial, sans-serif;
+}
+
+.magnifier-wrapper {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Image Container */
+.image-container {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Lens */
+.lens {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border: 2px solid rgba(255,255,255,0.9);
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(2px);
+  display: none;
+  pointer-events: none;
+  transition: transform 0.05s linear;
+}
+
+/* Zoom Container */
+.zoom-container {
+  width: 400px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  display: none;
+}
+
+.zoom-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin: top left;
+  transition: transform 0.05s linear;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .magnifier-wrapper {
+    flex-direction: column;
+  }
+}

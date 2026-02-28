@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuizO</title>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- External CSS (optional) -->
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <nav>
+      <h1>Quiz<span>O</span></h1>
+      <div>
+        <button id="start">
+          <i class="fa-solid fa-rocket"></i> Start Quiz
+        </button>
+        <!-- ===== QUIZ TIMER ===== -->
+        <div class="quiz-timer">
+          <i class="fa-solid fa-clock"></i>
+          <span id="time">10:00</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+      <h1>Take your quiz now!</h1>
+
+      <!-- display none initially -->
+      <form class="quiz-form">
+        <!-- Submit & Cancel Buttons -->
+        <div class="quiz-actions">
+          <button class="submit-btn">Submit Quiz</button>
+          <a href="main.html" class="cancel-btn">Cancel</a>
+        </div>
+      </form>
+
+      <div class="score">
+       <p>Result : <span id="marks" >10</span>/ 10</p>
+      </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <p></p>
+    </footer>
+
+    <!-- ===== EXTERNAL JS ===== -->
+    <script src="main.js"></script>
+  </body>
+</html>

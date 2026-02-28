@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css" />
+  <title>Advanced Kanban Board</title>
+</head>
+<body>
+
+  <!-- Modal -->
+  <div class="overlay hidden">
+    <div class="pop-up">
+      <h2 class="modal-title">Create Task</h2>
+
+      <label>Title</label>
+      <input type="text" id="taskTitle" />
+
+      <label>Description</label>
+      <textarea id="taskDescription"></textarea>
+
+      <div class="popup-actions">
+        <button class="cancel">Cancel</button>
+        <button class="save">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <nav>
+    <h1>KANBAN BOARD</h1>
+    <button class="add-task">+ Add Task</button>
+  </nav>
+
+  <main class="main">
+    <section class="column" data-status="todo">
+      <div class="section-head">
+        <p>To Do</p>
+        <span class="count">0</span>
+      </div>
+      <div class="cards"></div>
+    </section>
+
+    <section class="column" data-status="progress">
+      <div class="section-head">
+        <p>In Progress</p>
+        <span class="count">0</span>
+      </div>
+      <div class="cards"></div>
+    </section>
+
+    <section class="column" data-status="done">
+      <div class="section-head">
+        <p>Done</p>
+        <span class="count">0</span>
+      </div>
+      <div class="cards"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

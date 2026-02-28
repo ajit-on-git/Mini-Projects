@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+:root {
+  --bg-main: #0f0f0f;
+  --bg-medium: #1a1a1a;
+  --bg-small: #2b2b2b;
+  --accent: #ff6b00;
+  --accent-hover: #ff8a3d;
+  --text-main: #f2f2f2;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg-main);
+  color: var(--text-main);
+  padding: 15px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.add-task {
+  background: var(--accent);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-task:hover {
+  background: var(--accent-hover);
+}
+
+.main {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.column {
+  background: var(--bg-medium);
+  border-radius: 12px;
+  padding: 15px;
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.cards {
+  flex: 1;
+}
+
+.card {
+  background: var(--bg-small);
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  cursor: grab;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card.dragging {
+  opacity: 0.5;
+}
+
+.card h3 {
+  font-size: 16px;
+}
+
+.card p {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.edit {
+  background: #4caf50;
+  border: none;
+  padding: 4px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.delete {
+  background: #d32f2f;
+  border: none;
+  padding: 4px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.column.drag-over {
+  border: 2px dashed var(--accent);
+}
+
+/* Modal */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.pop-up {
+  background: var(--bg-medium);
+  padding: 20px;
+  border-radius: 12px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pop-up input,
+.pop-up textarea {
+  background: var(--bg-small);
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  color: white;
+}
+
+.popup-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.save {
+  background: var(--accent);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancel {
+  background: #444;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@media(max-width:900px){
+  .main{
+    grid-template-columns:1fr;
+  }
+}

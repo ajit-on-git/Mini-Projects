@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advanced Image Magnifier</title>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="magnifier-wrapper">
+
+    <!-- Source Image -->
+    <div class="image-container" id="imageContainer">
+      <img
+        id="sourceImage"
+        src="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+        alt="Landscape"
+      />
+
+      <!-- Lens -->
+      <div class="lens" id="lens"></div>
+    </div>
+
+    <!-- Zoomed View -->
+    <div class="zoom-container" id="zoomContainer">
+      <img
+        id="zoomImage"
+        src="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+        alt="Zoomed"
+      />
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
